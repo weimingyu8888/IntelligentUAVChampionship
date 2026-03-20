@@ -1,0 +1,41 @@
+{
+  "configurations": [
+    {
+      "browse": {
+        "databaseFilename": "${default}",
+        "limitSymbolsToIncludedHeaders": false
+      },
+      "includePath": [
+        "/home/jason/IntelligentUAVChampionship/basic_dev/devel/include/**",
+        "/opt/ros/noetic/include/**",
+        "/home/jason/IntelligentUAVChampionship/basic_dev/src/basic_dev/include/**",
+        "/home/jason/catkin_ws/src/VINS-Fusion/camera_models/include/**",
+        "/home/jason/IntelligentUAVChampionship/basic_dev/src/EGO-Planner/src/planner/drone_detect/include/**",
+        "/home/jason/IntelligentUAVChampionship/basic_dev/src/EGO-Planner/src/planner/plan_manage/include/**",
+        "/home/jason/IntelligentUAVChampionship/basic_dev/src/FAST_LIO/include/**",
+        "/home/jason/IntelligentUAVChampionship/basic_dev/src/imu_gps_odometry/include/**",
+        "/home/jason/IntelligentUAVChampionship/basic_dev/src/EGO-Planner/src/uav_simulator/mockamap/include/**",
+        "/home/jason/IntelligentUAVChampionship/basic_dev/src/EGO-Planner/src/planner/path_searching/include/**",
+        "/home/jason/IntelligentUAVChampionship/basic_dev/src/path_sender/include/**",
+        "/home/jason/IntelligentUAVChampionship/basic_dev/src/EGO-Planner/src/planner/plan_env/include/**",
+        "/home/jason/IntelligentUAVChampionship/basic_dev/src/EGO-Planner/src/Utils/pose_utils/include/**",
+        "/home/jason/IntelligentUAVChampionship/basic_dev/src/EGO-Planner/src/planner/px4ctrl/include/**",
+        "/home/jason/IntelligentUAVChampionship/basic_dev/src/EGO-Planner/src/Utils/quadrotor_msgs/include/**",
+        "/home/jason/IntelligentUAVChampionship/basic_dev/src/EGO-Planner/src/Utils/selected_points_publisher/include/**",
+        "/home/jason/IntelligentUAVChampionship/basic_dev/src/EGO-Planner/src/uav_simulator/so3_control/include/**",
+        "/home/jason/IntelligentUAVChampionship/basic_dev/src/EGO-Planner/src/uav_simulator/so3_quadrotor_simulator/include/**",
+        "/home/jason/IntelligentUAVChampionship/basic_dev/src/EGO-Planner/src/planner/swarm_bridge/include/**",
+        "/home/jason/IntelligentUAVChampionship/basic_dev/src/EGO-Planner/src/planner/traj_opt/include/**",
+        "/home/jason/IntelligentUAVChampionship/basic_dev/src/EGO-Planner/src/planner/traj_utils/include/**",
+        "/home/jason/IntelligentUAVChampionship/basic_dev/src/EGO-Planner/src/Utils/uav_utils/include/**",
+        "/usr/include/**"
+      ],
+      "name": "ROS",
+      "intelliSenseMode": "gcc-x64",
+      "compilerPath": "/usr/bin/gcc",
+      "cStandard": "gnu11",
+      "cppStandard": "c++14"
+    }
+  ],
+  "version": 4
+}

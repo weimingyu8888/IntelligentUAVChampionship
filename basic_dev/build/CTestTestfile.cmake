@@ -1,0 +1,37 @@
+# CMake generated Testfile for 
+# Source directory: /home/jason/IntelligentUAVChampionship/basic_dev/src
+# Build directory: /home/jason/IntelligentUAVChampionship/basic_dev/build
+# 
+# This file includes the relevant testing commands required for 
+# testing this directory and lists subdirectories to be tested as well.
+subdirs("gtest")
+subdirs("EGO-Planner/src/Utils/quadrotor_msgs")
+subdirs("EGO-Planner/src/uav_simulator/map_generator")
+subdirs("EGO-Planner/src/planner/plan_env")
+subdirs("EGO-Planner/src/planner/path_searching")
+subdirs("EGO-Planner/src/uav_simulator/fake_drone")
+subdirs("EGO-Planner/src/Utils/pose_utils")
+subdirs("EGO-Planner/src/planner/drone_detect")
+subdirs("EGO-Planner/src/Utils/manual_take_over")
+subdirs("EGO-Planner/src/Utils/odom_visualization")
+subdirs("livox_ros_driver2")
+subdirs("FAST_LIO")
+subdirs("EGO-Planner/src/uav_simulator/local_sensing")
+subdirs("EGO-Planner/src/uav_simulator/mockamap")
+subdirs("EGO-Planner/src/uav_simulator/so3_control")
+subdirs("airsim_ros")
+subdirs("basic_dev")
+subdirs("imu_gps_odometry")
+subdirs("path_sender")
+subdirs("EGO-Planner/src/planner/traj_utils")
+subdirs("EGO-Planner/src/planner/traj_opt")
+subdirs("EGO-Planner/src/Utils/moving_obstacles")
+subdirs("EGO-Planner/src/planner/swarm_bridge")
+subdirs("EGO-Planner/src/Utils/uav_utils")
+subdirs("EGO-Planner/src/Utils/assign_goals")
+subdirs("EGO-Planner/src/planner/px4ctrl")
+subdirs("EGO-Planner/src/planner/plan_manage")
+subdirs("EGO-Planner/src/Utils/random_goals")
+subdirs("EGO-Planner/src/uav_simulator/so3_quadrotor_simulator")
+subdirs("EGO-Planner/src/Utils/rviz_plugins")
+subdirs("EGO-Planner/src/Utils/selected_points_publisher")
